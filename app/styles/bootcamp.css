@@ -1,0 +1,7 @@
+:root {
+  --color-primary: #1a73e8;    /* Azul principal */
+  --color-secondary: #34a853;  /* Verde destaque */
+  --color-dark: #2d3748;       /* Escuro para texto */
+  --color-light: #f7fafc;      /* Background claro */
+  --color-gray: #e5e7eb;       /* Bordas e separadores */
+}
